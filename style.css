@@ -1,0 +1,40 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+  width: 100%;
+}
+body{
+    height: 3500px;
+    background-color: #dadada;
+}
+#prg{
+    display: flex;
+    left:calc(50% - 200px);
+    margin-top: 50px;
+    top: 10vh;
+    width: 0;
+    height: 10px;
+    border-radius: 5px;
+    background-color: green;
+    position: fixed;
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1),.1s;
+    transition: ease;
+    transform-origin: left;
+}
+::-webkit-scrollbar{
+    background-color:#dadada;
+}
+::-webkit-scrollbar-thumb{
+    background-color: orangered;
+    border-radius: 10px;
+}
+h3{
+    display: flex;
+    justify-self: center;
+    margin-top: 50px;
+    position: fixed;
+}
